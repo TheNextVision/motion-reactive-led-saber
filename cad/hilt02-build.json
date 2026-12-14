@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "parts": [
+    {
+      "name": "D20 Fensterkragen unten L",
+      "volume_mm3": 5014.330367356788
+    },
+    {
+      "name": "D21 Fensterkragen unten R",
+      "volume_mm3": 5126.5876851002495
+    },
+    {
+      "name": "D22 Steuerpanzer oben L",
+      "volume_mm3": 10167.576272285882
+    },
+    {
+      "name": "D23 Steuerpanzer oben R",
+      "volume_mm3": 10278.311083922648
+    },
+    {
+      "name": "D24 Schalterdeckel - 19.4 Durchgang - T2.5",
+      "volume_mm3": 2494.443652049014
+    },
+    {
+      "name": "D25 Dunkle Unterlage oben - TPU",
+      "volume_mm3": 2748.2873604503766
+    },
+    {
+      "name": "D26 Dunkle Unterlage unten - TPU",
+      "volume_mm3": 1458.767132767889
+    },
+    {
+      "name": "D27 Kabelt\u00fclle - TPU - Loch5 Kanal3.2",
+      "volume_mm3": 57.879917651577415
+    }
+  ],
+  "switch_exported": true
+}

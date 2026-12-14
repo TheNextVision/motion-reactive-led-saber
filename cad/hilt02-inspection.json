@@ -1,0 +1,485 @@
+{
+  "status": "complete",
+  "cable_bores": [
+    {
+      "z_mm": -10,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": -10,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 12.828335870441043
+    },
+    {
+      "z_mm": -10,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 15.239735130451237
+    },
+    {
+      "z_mm": -10,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989662683
+    },
+    {
+      "z_mm": -10,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511156
+    },
+    {
+      "z_mm": -10,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.061405852767042
+    },
+    {
+      "z_mm": -10,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 15.105375564591004
+    },
+    {
+      "z_mm": -10,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 12.852643534305063
+    },
+    {
+      "z_mm": 0,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 7.560711242332844
+    },
+    {
+      "z_mm": 0,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 14.818286172169051
+    },
+    {
+      "z_mm": 0,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 21.130006306322578
+    },
+    {
+      "z_mm": 0,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989662657
+    },
+    {
+      "z_mm": 0,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511155
+    },
+    {
+      "z_mm": 0,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.06140585269395
+    },
+    {
+      "z_mm": 0,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 21.622709653181442
+    },
+    {
+      "z_mm": 0,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 14.893331736818284
+    },
+    {
+      "z_mm": 20,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 7.385846742106765
+    },
+    {
+      "z_mm": 20,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 15.042147279946859
+    },
+    {
+      "z_mm": 20,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 27.802331697017163
+    },
+    {
+      "z_mm": 20,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989662731
+    },
+    {
+      "z_mm": 20,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511172
+    },
+    {
+      "z_mm": 20,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.06140585276701
+    },
+    {
+      "z_mm": 20,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 28.657236075158785
+    },
+    {
+      "z_mm": 20,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 15.08432774566241
+    },
+    {
+      "z_mm": 40,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 40,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 13.11300765368996
+    },
+    {
+      "z_mm": 40,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 27.802331697017287
+    },
+    {
+      "z_mm": 40,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989662815
+    },
+    {
+      "z_mm": 40,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511142
+    },
+    {
+      "z_mm": 40,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.061405852766903
+    },
+    {
+      "z_mm": 40,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 28.657236075158774
+    },
+    {
+      "z_mm": 40,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 13.15983830711165
+    },
+    {
+      "z_mm": 55,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 55,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 12.82833587044109
+    },
+    {
+      "z_mm": 55,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 15.239735130451194
+    },
+    {
+      "z_mm": 55,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.10415998966283
+    },
+    {
+      "z_mm": 55,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.10537556451113
+    },
+    {
+      "z_mm": 55,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.061405852693895
+    },
+    {
+      "z_mm": 55,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 15.105375564591037
+    },
+    {
+      "z_mm": 55,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 12.852643534305177
+    },
+    {
+      "z_mm": 60,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 60,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 12.862154588656223
+    },
+    {
+      "z_mm": 60,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 15.239735130451276
+    },
+    {
+      "z_mm": 60,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989733194
+    },
+    {
+      "z_mm": 60,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511151
+    },
+    {
+      "z_mm": 60,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.061405852685514
+    },
+    {
+      "z_mm": 60,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 15.105375564590998
+    },
+    {
+      "z_mm": 60,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 12.854439187490653
+    },
+    {
+      "z_mm": 76,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 76,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 2.7807862942948236
+    },
+    {
+      "z_mm": 76,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 31.172612223390765
+    },
+    {
+      "z_mm": 76,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989733242
+    },
+    {
+      "z_mm": 76,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511156
+    },
+    {
+      "z_mm": 76,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.061405852685448
+    },
+    {
+      "z_mm": 76,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 30.96442044019803
+    },
+    {
+      "z_mm": 76,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 2.780784320186515
+    },
+    {
+      "z_mm": 84,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 84,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 0.06208123618018575
+    },
+    {
+      "z_mm": 84,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 31.172612223390693
+    },
+    {
+      "z_mm": 84,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989662644
+    },
+    {
+      "z_mm": 84,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511156
+    },
+    {
+      "z_mm": 84,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.061405852693955
+    },
+    {
+      "z_mm": 84,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 30.964420440198033
+    },
+    {
+      "z_mm": 84,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 0.0620812503409062
+    },
+    {
+      "z_mm": 100,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 100,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 100,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 31.172612223390697
+    },
+    {
+      "z_mm": 100,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989662673
+    },
+    {
+      "z_mm": 100,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511167
+    },
+    {
+      "z_mm": 100,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.061405852693923
+    },
+    {
+      "z_mm": 100,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 30.96442044019803
+    },
+    {
+      "z_mm": 100,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 116,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 116,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 116,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 31.17261222339087
+    },
+    {
+      "z_mm": 116,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.104159989662676
+    },
+    {
+      "z_mm": 116,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.105375564511155
+    },
+    {
+      "z_mm": 116,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.061405852694012
+    },
+    {
+      "z_mm": 116,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 30.96442044019803
+    },
+    {
+      "z_mm": 116,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 136,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 136,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 136,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 31.17261222339048
+    },
+    {
+      "z_mm": 136,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 15.125490924771036
+    },
+    {
+      "z_mm": 136,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 15.145257065216049
+    },
+    {
+      "z_mm": 136,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 15.107803064531295
+    },
+    {
+      "z_mm": 136,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 30.96442044019803
+    },
+    {
+      "z_mm": 136,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 147,
+      "angle_deg": 0,
+      "core_wall_intersection_mm3": 15.920971219597172
+    },
+    {
+      "z_mm": 147,
+      "angle_deg": 45,
+      "core_wall_intersection_mm3": 15.744030641893097
+    },
+    {
+      "z_mm": 147,
+      "angle_deg": 90,
+      "core_wall_intersection_mm3": 15.920971266022397
+    },
+    {
+      "z_mm": 147,
+      "angle_deg": 135,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 147,
+      "angle_deg": 180,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 147,
+      "angle_deg": 225,
+      "core_wall_intersection_mm3": 0.0
+    },
+    {
+      "z_mm": 147,
+      "angle_deg": 270,
+      "core_wall_intersection_mm3": 15.775013229992362
+    },
+    {
+      "z_mm": 147,
+      "angle_deg": 315,
+      "core_wall_intersection_mm3": 15.69784902766596
+    }
+  ]
+}

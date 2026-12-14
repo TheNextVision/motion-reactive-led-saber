@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "collisions": [],
+  "core_collisions": [],
+  "new_feature_warnings": [],
+  "visible_bodies": 48,
+  "core_extraction_intersection_mm3": 0.0,
+  "cable_path_core_intersection_mm3": 0.0,
+  "stls": [
+    {
+      "id": "D02",
+      "name": "D02 TPU-Griffring"
+    },
+    {
+      "id": "D03",
+      "name": "D03 TPU-Griffring"
+    },
+    {
+      "id": "D04",
+      "name": "D04 TPU-Griffring"
+    },
+    {
+      "id": "D05",
+      "name": "D05 TPU-Griffring"
+    },
+    {
+      "id": "D06",
+      "name": "D06 TPU-Griffring"
+    },
+    {
+      "id": "D07",
+      "name": "D07 TPU-Griffring"
+    },
+    {
+      "id": "D11",
+      "name": "D11 Core-Stuetzring - TPU - axial abstimmen"
+    },
+    {
+      "id": "D12",
+      "name": "D12 Core-Anschlagring - TPU - Kontaktstack pruefen"
+    },
+    {
+      "id": "D13",
+      "name": "D13 Lautsprechergitter - PETG"
+    },
+    {
+      "id": "D20",
+      "name": "D20 Fensterkragen unten L"
+    },
+    {
+      "id": "D21",
+      "name": "D21 Fensterkragen unten R"
+    },
+    {
+      "id": "D22",
+      "name": "D22 Steuerpanzer oben L"
+    },
+    {
+      "id": "D23",
+      "name": "D23 Steuerpanzer oben R"
+    },
+    {
+      "id": "D24",
+      "name": "D24 Schalterdeckel - 19.4 Durchgang - T2.5"
+    },
+    {
+      "id": "D25",
+      "name": "D25 Dunkle Unterlage oben - TPU"
+    },
+    {
+      "id": "D26",
+      "name": "D26 Dunkle Unterlage unten - TPU"
+    },
+    {
+      "id": "D27",
+      "name": "D27 Kabelt\u00fclle - TPU - Loch5 Kanal3.2"
+    }
+  ],
+  "save_succeeded": true
+}

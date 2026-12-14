@@ -1,0 +1,206 @@
+[
+  {
+    "id": "D02",
+    "name": "D02 TPU-Griffring",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D03",
+    "name": "D03 TPU-Griffring",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D04",
+    "name": "D04 TPU-Griffring",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D05",
+    "name": "D05 TPU-Griffring",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D06",
+    "name": "D06 TPU-Griffring",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D07",
+    "name": "D07 TPU-Griffring",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D11",
+    "name": "D11 Core-Stuetzring - TPU - axial abstimmen",
+    "triangles": 1564,
+    "dimensions_mm": [
+      28.0,
+      28.0,
+      19.2
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D12",
+    "name": "D12 Core-Anschlagring - TPU - Kontaktstack pruefen",
+    "triangles": 792,
+    "dimensions_mm": [
+      27.59382,
+      27.59691,
+      1.0
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D13",
+    "name": "D13 Lautsprechergitter - PETG",
+    "triangles": 3672,
+    "dimensions_mm": [
+      25.99418,
+      25.99709,
+      1.8
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D20",
+    "name": "D20 Fensterkragen unten L",
+    "triangles": 2928,
+    "dimensions_mm": [
+      22.64078,
+      45.59901,
+      32.0
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D21",
+    "name": "D21 Fensterkragen unten R",
+    "triangles": 3608,
+    "dimensions_mm": [
+      22.64078,
+      45.59901,
+      32.0
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D22",
+    "name": "D22 Steuerpanzer oben L",
+    "triangles": 3406,
+    "dimensions_mm": [
+      22.65,
+      50.29951,
+      53.0
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D23",
+    "name": "D23 Steuerpanzer oben R",
+    "triangles": 4084,
+    "dimensions_mm": [
+      22.65,
+      50.29951,
+      53.0
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D24",
+    "name": "D24 Schalterdeckel - 19.4 Durchgang - T2.5",
+    "triangles": 932,
+    "dimensions_mm": [
+      34.0,
+      39.0,
+      2.5
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D25",
+    "name": "D25 Dunkle Unterlage oben - TPU",
+    "triangles": 1080,
+    "dimensions_mm": [
+      36.1,
+      36.1,
+      42.8
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D26",
+    "name": "D26 Dunkle Unterlage unten - TPU",
+    "triangles": 800,
+    "dimensions_mm": [
+      36.09127,
+      36.09563,
+      21.8
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  },
+  {
+    "id": "D27",
+    "name": "D27 Kabelt\u00fclle - TPU - Loch5 Kanal3.2",
+    "triangles": 1162,
+    "dimensions_mm": [
+      7.0,
+      6.99667,
+      3.9
+    ],
+    "nonmanifold_edges": 0,
+    "z_min_mm": 0
+  }
+]

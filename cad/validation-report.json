@@ -1,0 +1,190 @@
+{
+  "status": "complete",
+  "pairs": [],
+  "thread_alignment": [
+    {
+      "part": "02 Emitter - Alu 40 - L58",
+      "angle_deg": 180,
+      "overlap_mm3": 0.0,
+      "trials": [
+        [
+          143.38956128814843,
+          0
+        ],
+        [
+          0.0,
+          180
+        ]
+      ]
+    },
+    {
+      "part": "03 Pommel - Alu 40 - L28",
+      "angle_deg": 5,
+      "overlap_mm3": 0.0,
+      "trials": [
+        [
+          2.9088864090399325,
+          0
+        ],
+        [
+          114.53335890714555,
+          180
+        ],
+        [
+          52.13647572297431,
+          90
+        ],
+        [
+          89.5685744531994,
+          270
+        ],
+        [
+          33.557839674320384,
+          -30
+        ],
+        [
+          28.449255666763985,
+          -25
+        ],
+        [
+          23.34102626624922,
+          -20
+        ],
+        [
+          18.233483087895035,
+          -15
+        ],
+        [
+          13.126617490197445,
+          -10
+        ],
+        [
+          8.016944894868484,
+          -5
+        ],
+        [
+          2.9088864090410427,
+          0
+        ],
+        [
+          0.0,
+          5
+        ]
+      ]
+    }
+  ],
+  "core_extraction_envelope_tube_intersection_mm3": 0.0,
+  "core_collisions": [],
+  "sketches": [
+    {
+      "part": "01 Griffrohr - Alu 35x28 - L198",
+      "name": "Griffrohr - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 124
+    },
+    {
+      "part": "02 Emitter - Alu 40 - L58",
+      "name": "Emitter - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 58
+    },
+    {
+      "part": "02 Emitter - Alu 40 - L58",
+      "name": "M4 Blade-Klemmung - Kernloch 3.3 - Z172",
+      "fully_constrained": false,
+      "dimensions": 0
+    },
+    {
+      "part": "03 Pommel - Alu 40 - L28",
+      "name": "Pommel mit axialem Schallauslass - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 51
+    },
+    {
+      "part": "D01 TPU-Griffring",
+      "name": "TPU-Griffring 1 - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D02 TPU-Griffring",
+      "name": "TPU-Griffring 2 - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D03 TPU-Griffring",
+      "name": "TPU-Griffring 3 - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D04 TPU-Griffring",
+      "name": "TPU-Griffring 4 - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D05 TPU-Griffring",
+      "name": "TPU-Griffring 5 - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D06 TPU-Griffring",
+      "name": "TPU-Griffring 6 - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D07 TPU-Griffring",
+      "name": "TPU-Griffring 7 - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D08 Bedienmanschette - Druckteil - Schalter offen",
+      "name": "Abnehmbare Bedienmanschette - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D09 Akzentring - Druckteil",
+      "name": "Akzentring - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D10 Akzentring - Druckteil",
+      "name": "Akzentring - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 10
+    },
+    {
+      "part": "D11 Core-Stuetzring - TPU - axial abstimmen",
+      "name": "Core-Stuetzring - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 14
+    },
+    {
+      "part": "D12 Core-Anschlagring - TPU - Kontaktstack pruefen",
+      "name": "Core-Anschlagring - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 6
+    },
+    {
+      "part": "D13 Lautsprechergitter - PETG",
+      "name": "Lautsprechergitter - Drehprofil mm",
+      "fully_constrained": false,
+      "dimensions": 6
+    },
+    {
+      "part": "D13 Lautsprechergitter - PETG",
+      "name": "Schalloeffnungen - axial druckbar",
+      "fully_constrained": false,
+      "dimensions": 0
+    }
+  ],
+  "unhealthy_features": [],
+  "save_succeeded": true
+}

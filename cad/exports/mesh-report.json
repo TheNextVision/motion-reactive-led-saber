@@ -1,0 +1,145 @@
+[
+  {
+    "file": "D01.stl",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D02.stl",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D03.stl",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D04.stl",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D05.stl",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D06.stl",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D07.stl",
+    "triangles": 1248,
+    "dimensions_mm": [
+      34.79221,
+      34.7961,
+      6.4
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D08.stl",
+    "triangles": 1488,
+    "dimensions_mm": [
+      36.6,
+      36.57956,
+      39.0
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D09.stl",
+    "triangles": 1252,
+    "dimensions_mm": [
+      36.39186,
+      36.39593,
+      2.0
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D10.stl",
+    "triangles": 1252,
+    "dimensions_mm": [
+      36.39186,
+      36.39593,
+      2.0
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D11.stl",
+    "triangles": 1564,
+    "dimensions_mm": [
+      28.0,
+      28.0,
+      19.2
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D12.stl",
+    "triangles": 792,
+    "dimensions_mm": [
+      27.59382,
+      27.59691,
+      1.0
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  },
+  {
+    "file": "D13.stl",
+    "triangles": 3672,
+    "dimensions_mm": [
+      25.99418,
+      25.99709,
+      1.8
+    ],
+    "z_min_mm": 0,
+    "nonmanifold_edges": 0
+  }
+]

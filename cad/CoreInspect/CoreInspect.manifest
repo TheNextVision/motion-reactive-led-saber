@@ -1,0 +1,1 @@
+{"autodeskProduct":"Fusion360","type":"script","author":"Codex","description":{"":"Core inspection; explicit build/finish modes controlled by cad/build-request.json"},"version":"1.0","runOnStartup":false,"supportedOS":"windows|mac"}

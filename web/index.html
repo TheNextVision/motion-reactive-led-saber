@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#020912">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Kyber">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <title>Kyber · Saber Control</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-definitions" aria-hidden="true"><defs>
+    <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 2v10M6 5a9 9 0 1 0 12 0"/></symbol>
+    <symbol id="i-blade" viewBox="0 0 24 24"><path d="m5 3 15 15-3 3L2 6V2h4M16 3l6-1-1 6-8 8M3 17l4 4m-5 1 5-5m10 0 5 5"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9ZM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="i-effects" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-7Z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="m9 3 1-2h4l1 2 3 2 2-.2 2 3-1 2v4l1 2-2 3-2-.2-3 2-1 2h-4l-1-2-3-2-2 .2-2-3 1-2v-4l-1-2 2-3 2 .2Z"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0m-11 4a6 6 0 0 1 8 0"/><circle cx="12" cy="20" r="1"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-16v20m5-16v12m4-8v4"/></symbol>
+  </defs></svg>
+
+  <div class="app-shell">
+    <div class="ambient-field" aria-hidden="true"><div class="star-field"></div><div class="circuit-plane"></div><div class="orbital orbital-one"></div><div class="orbital orbital-two"></div></div>
+    <header class="topbar">
+      <div class="device-link">
+        <button id="refreshConnection" class="wifi-emblem" type="button" aria-label="Verbindung und Ansicht aktualisieren" title="Verbindung und Ansicht aktualisieren"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg></button>
+        <div><div class="connection"><span id="statusDot" class="status-dot"></span><span id="connectionLabel">VERBINDE …</span></div><p class="device-name">Saber Mk. I <span> / KYBER</span></p></div>
+      </div>
+      <button id="settings" class="icon-button" aria-label="Einstellungen öffnen"><svg class="icon"><use href="#i-settings"/></svg></button>
+    </header>
+
+    <main>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <section class="telemetry" aria-label="Saber-Status">
+        <div class="hud-card battery-card"><strong id="batteryValue">—<small>%</small></strong><div class="battery-track"><span id="batteryFill"></span></div><div class="battery-caption"><span class="micro-label">AKKU</span><button id="batteryInfo" class="battery-info" type="button" aria-label="Information zur Akkumessung">i</button></div></div>
+        <div class="hud-card link-card"><div class="signal-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><strong id="linkState">OFFLINE</strong><span class="micro-label">VERBINDUNG</span><small id="signalDetail" class="telemetry-detail">— dBm</small></div>
+      </section>
+
+      <section class="control-room" aria-label="Klinge konfigurieren">
+        <div class="color-rail">
+          <h1>FARBE</h1>
+          <div class="swatches" aria-label="Klingenfarben">
+            <button style="--swatch:#159cff" data-color="#159cff" aria-label="Blau" data-device disabled></button>
+            <button style="--swatch:#ff364c" data-color="#ff364c" aria-label="Rot" data-device disabled></button>
+            <button style="--swatch:#36e957" data-color="#36e957" aria-label="Grün" data-device disabled></button>
+            <button style="--swatch:#a343ff" data-color="#a343ff" aria-label="Violett" data-device disabled></button>
+            <button style="--swatch:#ffdc54" data-color="#ffdc54" aria-label="Gold" data-device disabled></button>
+            <button style="--swatch:#3be9ff" data-color="#3be9ff" aria-label="Cyan" data-device disabled></button>
+            <button style="--swatch:#edf6ff" data-color="#edf6ff" aria-label="Weiß" data-device disabled></button>
+            <button style="--swatch:#fa4fde" data-color="#fa4fde" aria-label="Magenta" data-device disabled></button>
+          </div>
+          <label class="custom-color" for="colorPicker">EIGENE<input type="color" id="colorPicker" value="#159cff" aria-label="Eigene Klingenfarbe" data-device disabled></label>
+          <span id="colorValue" class="color-value">#159CFF</span>
+        </div>
+
+        <div class="saber-scene" id="saberScene">
+          <div class="saber-assembly">
+            <!-- All projections share the hilt's scale and contact point. -->
+            <svg class="hud-rings" viewBox="0 0 480 480" aria-hidden="true">
+              <defs>
+                <radialGradient id="hudAura"><stop stop-color="#0863bd" stop-opacity=".38"/><stop offset=".62" stop-color="#063766" stop-opacity=".28"/><stop offset="1" stop-color="#041324" stop-opacity="0"/></radialGradient>
+                <linearGradient id="hudArc" x2="0" y2="1"><stop stop-color="#1b6094"/><stop offset=".5" stop-color="#49b9ff"/><stop offset="1" stop-color="#1b6094"/></linearGradient>
+              </defs>
+              <circle cx="240" cy="240" r="240" fill="url(#hudAura)"/>
+              <g fill="none">
+                <g stroke="#1c4b70">
+                  <circle class="holo-orbit-outer" cx="240" cy="240" r="225" stroke-width="3" pathLength="360" stroke-dasharray="72 22 26 9 3 10 62 28 58 70" transform="rotate(-91 240 240)" opacity=".55"/>
+                  <circle cx="240" cy="240" r="212" stroke-width="1.5" opacity=".42"/>
+                  <circle class="holo-orbit-inner" cx="240" cy="240" r="203" stroke-width="3" pathLength="360" stroke-dasharray="48 12 18 102" transform="rotate(-135 240 240)" opacity=".72"/>
+                  <circle cx="240" cy="240" r="194" stroke-width="1" pathLength="360" stroke-dasharray="64 26 64 26" transform="rotate(-35 240 240)" opacity=".36"/>
+                </g>
+                <circle cx="240" cy="240" r="171" stroke="#205e90" stroke-width="1.5"/>
+                <circle cx="240" cy="240" r="153" stroke="#246a9f" stroke-width="1.6" opacity=".82"/>
+                <circle cx="240" cy="240" r="169" stroke="url(#hudArc)" stroke-width="8" pathLength="360" stroke-dasharray="48 132" stroke-dashoffset="24"/>
+                <circle cx="240" cy="240" r="174" stroke="#4cabed" stroke-width="1" pathLength="360" stroke-dasharray="48 132" stroke-dashoffset="24" opacity=".45"/>
+                <path d="M24 240H456M240 24V456" stroke="#20527c" stroke-width="1" stroke-dasharray="2 13" opacity=".5"/>
+                <path class="holo-traces" d="M15 367 48 405V468L-30 546M465 367 432 405V468L510 546M1 385 30 417V475L-37 542M479 385 450 417V475L517 542" stroke="#123653" stroke-width="1.5" opacity=".45"/>
+              </g>
+              <g fill="#87d9ff"><circle cx="87" cy="240" r="1.4"/><circle cx="393" cy="240" r="1.4"/></g>
+            </svg>
+            <div class="ground-plane" aria-hidden="true"></div>
+            <svg class="floor-rings" viewBox="0 0 660 200" aria-hidden="true">
+              <defs>
+                <linearGradient id="floorLight" x2="0" y2="1"><stop stop-color="#18446b" stop-opacity=".12"/><stop offset=".45" stop-color="#235e93" stop-opacity=".3"/><stop offset="1" stop-color="#319ee8" stop-opacity=".8"/></linearGradient>
+                <radialGradient id="floorPool"><stop stop-color="#0d66b0" stop-opacity=".18"/><stop offset=".5" stop-color="#073967" stop-opacity=".1"/><stop offset="1" stop-color="#041626" stop-opacity="0"/></radialGradient>
+              </defs>
+              <ellipse cx="330" cy="89" rx="320" ry="90" fill="url(#floorPool)"/>
+              <g fill="none">
+                <ellipse cx="330" cy="85" rx="308" ry="77" stroke="#163d5a" stroke-width="1" opacity=".45"/>
+                <ellipse cx="330" cy="85" rx="284" ry="70" stroke="#1c4c70" stroke-width="1" opacity=".42"/>
+                <ellipse cx="330" cy="85" rx="245" ry="58" stroke="url(#floorLight)" stroke-width="1.6"/>
+                <ellipse cx="330" cy="85" rx="219" ry="49" stroke="#1b5079" stroke-width="1" opacity=".3"/>
+                <ellipse cx="330" cy="85" rx="176" ry="38" stroke="#174365" stroke-width="1" opacity=".22"/>
+                <path d="M90 99C111 124 190 140 291 143M306 143.7H327M343 143.7H358M369 143C470 140 549 124 570 99" stroke="#3bafff" stroke-width="1.8" opacity=".82"/>
+                <path d="M86 80C99 55 170 34 247 30M267 28 302 27M358 27 393 28M413 30C490 34 561 55 574 80" stroke="#225780" stroke-width="2" opacity=".45"/>
+                <path d="M30 120 10 135H-28L-43 150M630 120 650 135H688L703 150M82 144 64 159H-15M578 144 596 159H675" stroke="#164364" stroke-width="1" opacity=".4"/>
+              </g>
+            </svg>
+            <div class="blade-visual" aria-hidden="true"></div>
+            <img class="hilt-image" src="/images/saber-hilt.webp" width="160" height="961" alt="Lichtschwertgriff aus poliertem Chrom und Gold" decoding="async" fetchpriority="high">
+            <div class="hilt-reflection" aria-hidden="true"><img alt="" width="160" height="961"></div>
+            <button type="button" id="previewToggle" class="hilt-power" aria-pressed="true" aria-label="Display-Vorschau ein- oder ausschalten"><span id="previewLabel" class="sr-only">Vorschau ausschalten</span></button>
+          </div>
+        </div>
+
+        <div class="brightness-rail">
+          <label for="brightness">HELLIGKEIT</label>
+          <svg class="icon sun-top" aria-hidden="true"><use href="#i-sun"/></svg>
+          <div class="vertical-range"><input type="range" id="brightness" min="0" max="100" value="100" aria-label="Klingenhelligkeit" aria-orientation="vertical" data-device disabled></div>
+          <svg class="icon sun-bottom" aria-hidden="true"><use href="#i-sun"/></svg>
+          <output id="brightnessValue" for="brightness">100 %</output>
+        </div>
+      </section>
+
+      <section class="profile-deck" aria-label="Soundprofil auswählen">
+        <div class="deck-heading"><h2>SOUNDPROFIL</h2><div class="profile-tools"><button id="browseProfiles" class="browse-button">Profile <span id="libraryCount"></span> ↗</button></div></div>
+        <div class="profile-selector">
+          <button id="previousProfile" class="profile-arrow" aria-label="Vorheriges Profil" data-device disabled>‹</button>
+          <button id="openProfiles" class="selected-profile" aria-label="Sound-Bibliothek öffnen"><span class="wave-emblem"><svg class="icon"><use href="#i-wave"/></svg></span><span><strong id="activeName">Dein Saber</strong><small id="activeFont">Wird geladen …</small></span></button>
+          <button id="nextProfile" class="profile-arrow" aria-label="Nächstes Profil" data-device disabled>›</button>
+        </div>
+        <div class="profile-indicator"><div id="profileDots" class="profile-dots" aria-label="Profilposition"></div><span id="profilePosition"></span></div>
+      </section>
+      <div class="save-line"><span id="dirtyDot" class="save-dot"></span><span id="saveLabel">Gespeichert</span><small id="saveHint" class="sr-only">Änderungen werden beim Beenden übernommen.</small></div>
+      <div class="save-actions"><button id="discard" class="save-button discard-button" data-device disabled>Änderungen verwerfen</button><button id="save" class="save-button" data-device disabled>Speichern</button></div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Saber-Bereiche">
+      <button id="powerNav"><span><svg class="icon"><use href="#i-power"/></svg></span>POWER</button>
+      <button id="bladeNav" class="active" aria-current="page"><span><svg class="icon"><use href="#i-blade"/></svg></span>KLINGE</button>
+      <button id="soundNav"><span><svg class="icon"><use href="#i-sound"/></svg></span>SOUND</button>
+      <button id="effectsNav"><span><svg class="icon"><use href="#i-effects"/></svg></span>EFFEKTE</button>
+    </nav>
+    <p class="preview-hint">Display-Vorschau · Die echte Klinge bleibt im WLAN-Modus aus.</p>
+    <footer class="app-footer" aria-label="App-Werkzeuge">
+      <span class="footer-device"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>ESP32 · KYBER</span></span>
+      <button id="openDebug" class="footer-button">Diagnose</button>
+      <div class="footer-language" role="group" aria-label="Sprache"><button type="button" data-language="de" aria-label="Deutsch" aria-pressed="true">DE</button><span aria-hidden="true">/</span><button type="button" data-language="en" aria-label="English" aria-pressed="false">EN</button></div>
+      <select id="language" aria-label="Sprache" hidden><option value="de">Deutsch</option><option value="en">English</option></select>
+      <button id="footerRefresh" class="footer-button"><span aria-hidden="true">↻</span><span>Neu laden</span></button>
+    </footer>
+  </div>
+
+  <dialog id="settingsDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">KYBER CONTROL</span><h2>Einstellungen</h2></div><button class="close-sheet" aria-label="Einstellungen schließen">×</button></form>
+    <div class="sheet-body">
+      <button id="openOta" class="device-setting"><span><strong>Firmware-Update</strong><small>OTA vom Computer aktivieren</small></span><span aria-hidden="true">↗</span></button>
+      <h3 class="settings-heading">Font-Reihenfolge</h3><p class="small-copy">Reihenfolge für den Fontwechsel mit der Twist-Geste.</p><ol id="fontList" class="font-list"></ol>
+      <div class="install-note"><img src="/apple-touch-icon.png" alt="Kyber App-Icon" width="46" height="46"><p><strong>Kyber auf deinem Home-Bildschirm</strong><br>In Safari: Teilen → Zum Home-Bildschirm. Zum Verbinden muss das Saber-WLAN aktiv sein.</p></div>
+      <button id="exit" class="button" data-device disabled>WLAN beenden</button>
+    </div>
+  </dialog>
+
+  <dialog id="libraryDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">DEINE SAMMLUNG</span><h2>Profile</h2></div><button class="close-sheet" aria-label="Profilauswahl schließen">×</button></form><div class="sheet-body"><div class="library-actions"><button id="createProfile" class="button primary" data-device disabled>＋ Neu erstellen</button><button id="duplicateProfile" class="button" data-device disabled>Duplizieren</button><button id="editProfile" class="text-button" data-device disabled>Aktuelles Profil bearbeiten</button></div><p id="libraryActiveProfile" class="library-current"></p><p id="librarySource" class="small-copy"></p><label for="profileSearch" class="sr-only">Soundfonts und Profile durchsuchen</label><input id="profileSearch" type="search" placeholder="Name oder Soundfont suchen …" autocomplete="off"><p id="libraryResults" class="small-copy" aria-live="polite"></p><div id="libraryList" class="profile-list"></div></div></dialog>
+
+
+  <dialog id="profileDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">DEIN PROFIL</span><h2>Profil bearbeiten</h2></div><button class="close-sheet" aria-label="Profil schließen">×</button></form><div class="sheet-body"><label for="profileName" class="field-label">PROFILNAME</label><input id="profileName" maxlength="40" type="text" data-device disabled autocomplete="off"><p class="small-copy">Farbe und Helligkeit findest du auf der Hauptseite. Soundfont, Lautstärke und Effekt in den jeweiligen Menüs.</p><p id="profileCount" class="small-copy"></p><button id="deleteProfile" class="text-button danger" data-device disabled>Profil löschen</button></div></dialog>
+
+  <dialog id="wizardDialog" class="sheet wizard-sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow" id="wizardMode">NEUES PROFIL</span><h2 id="wizardTitle">Dein neues Profil</h2></div><button class="close-sheet" aria-label="Einrichtung abbrechen">×</button></form>
+    <div class="sheet-body">
+      <ol class="wizard-steps" aria-label="Einrichtungsschritte"><li>Name &amp; Sound</li><li>Klinge</li><li>Abschluss</li></ol>
+      <section id="wizardStep0" class="wizard-step"><h3>Wie soll dein Saber heißen?</h3><p class="small-copy">Beginne mit einem Namen und dem Klang deiner Klinge.</p><label for="wizardName" class="field-label">PROFILNAME</label><input id="wizardName" type="text" maxlength="40" autocomplete="off" placeholder="Zum Beispiel: Blue Horizon" data-device disabled><label for="wizardFont" class="field-label">SOUNDFONT VON DER SD-KARTE</label><select id="wizardFont" data-device disabled></select></section>
+      <section id="wizardStep1" class="wizard-step" hidden><h3>Gestalte deine Klinge</h3><div id="wizardPreview" class="wizard-preview" aria-hidden="true"><div class="blade-visual"></div><span class="preview-emitter"></span></div><label class="wizard-color-label" for="wizardColor">Klingenfarbe<input id="wizardColor" type="color" value="#159cff" data-device disabled></label><label for="wizardEffect" class="field-label">KLINGENEFFEKT</label><select id="wizardEffect" data-device disabled></select><div class="setting-heading"><label for="wizardBrightness">HELLIGKEIT</label><output id="wizardBrightnessValue" for="wizardBrightness">100 %</output></div><input id="wizardBrightness" type="range" min="0" max="100" value="100" data-device disabled></section>
+      <section id="wizardStep2" class="wizard-step" hidden><h3>Dein Profil ist bereit</h3><dl id="wizardSummary" class="wizard-summary"></dl><div class="setting-heading"><label for="wizardVolume">LAUTSTÄRKE</label><output id="wizardVolumeValue" for="wizardVolume">30 %</output></div><input id="wizardVolume" type="range" min="0" max="100" value="30" data-device disabled><p class="small-copy">Mit „Profil anlegen“ wird dein Profil ausgewählt. Anschließend mit „Speichern“ dauerhaft auf der SD-Karte sichern.</p></section>
+      <p id="wizardError" class="dialog-warning" role="alert" hidden></p><div class="wizard-navigation"><button id="wizardBack" class="button" data-device disabled>Zurück</button><button id="wizardNext" class="button primary" data-device disabled>Weiter</button><button id="wizardFinish" class="button primary" data-device disabled hidden>Profil anlegen</button></div>
+    </div>
+  </dialog>
+
+  <dialog id="otaDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">FIRMWARE CONTROL</span><h2>Wireless Update</h2></div><button class="close-sheet" aria-label="OTA-Ansicht schließen">×</button></form><div class="sheet-body">
+    <div class="ota-hero"><span class="ota-orb" aria-hidden="true">↑</span><div><strong id="otaStatus">OTA ist ausgeschaltet</strong><p id="otaDetail">Nur bei Bedarf für fünf Minuten freigeben.</p></div><output id="otaClock"></output></div>
+    <p class="small-copy">Aktiviere OTA und übertrage die Firmware anschließend mit PlatformIO vom Computer im Saber-WLAN. Gespeicherte Profile bleiben auf der SD-Karte.</p>
+    <label for="otaPassword" class="field-label">UPDATE-PASSWORT</label>
+    <input id="otaPassword" type="password" autocomplete="new-password" maxlength="64" placeholder="8–64 Zeichen, ohne Leerzeichen">
+    <div id="otaTransfer" hidden><label for="otaProgress" class="field-label">FIRMWARE WIRD ÜBERTRAGEN <output id="otaPercent">0 %</output></label><progress id="otaProgress" max="100" value="0"></progress></div>
+    <p id="otaError" class="dialog-warning" role="status" hidden></p><p id="otaLockHint" class="small-copy">Vor dem Aktivieren Änderungen speichern. Während OTA sind Einstellungen gesperrt. Stromversorgung und WLAN-Verbindung während des Updates beibehalten.</p>
+    <div id="otaUnsaved" class="ota-unsaved" hidden><p class="small-copy">Vor OTA bitte die Änderungen speichern oder verwerfen.</p><div class="dialog-actions"><button id="otaSaveChanges" class="button primary" data-device disabled>Änderungen speichern</button><button id="otaDiscardChanges" class="button" data-device disabled>Änderungen verwerfen</button></div></div>
+    <div class="dialog-actions"><button id="otaEnable" class="button primary">OTA für 5 Minuten aktivieren</button><button id="otaDisable" class="button" disabled>OTA ausschalten</button><button id="simulateOta" class="button" hidden>Demo-Transfer starten</button></div>
+    <details class="ota-instructions"><summary>Upload mit PlatformIO</summary><code>pio run -e main_lightsaber_ota -t upload</code><p class="small-copy">Ziel: 192.168.4.1 · Port 3232. Das Upload-Passwort aus der lokalen Secrets-Datei als THENEXTVISION_OTA_PASSWORD setzen. Nur Firmware hochladen, kein Dateisystem. Diese Firmware muss zunächst einmal per USB installiert werden.</p></details>
+  </div></dialog>
+
+  <dialog id="soundDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">SOUND CONTROL</span><h2>Dein Klang</h2></div><button class="close-sheet" aria-label="Sound schließen">×</button></form><div class="sheet-body"><label for="soundFont" class="field-label">SOUNDFONT VON DER SD-KARTE</label><select id="soundFont" data-device disabled></select><p id="soundFontHint" class="small-copy"></p><button id="soundCreateProfile" class="text-button" data-device disabled hidden>Eigene Variante einrichten</button><div class="setting-heading"><label for="volume">LAUTSTÄRKE</label><output id="volumeValue" for="volume">30 %</output></div><input id="volume" type="range" min="0" max="100" value="30" data-device disabled><p class="small-copy">Gilt für das gewählte Profil. Audio ist während der WLAN-Sitzung pausiert.</p></div></dialog>
+  <dialog id="effectsDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">BLADE EFFECTS</span><h2>Deine Energie</h2></div><button class="close-sheet" aria-label="Effekte schließen">×</button></form><div class="sheet-body"><label for="effect" class="field-label">KLINGENEFFEKT</label><select id="effect" data-device disabled><option value="0">Ruhige Klinge</option><option value="1">Sanftes Pulsieren</option><option value="2">Instabiles Funkeln</option><option value="3">Farbverlauf</option><option value="4">Regenbogen</option></select></div></dialog>
+  <dialog id="exitDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">POWER CONTROL</span><h2>WLAN beenden</h2></div><button class="close-sheet" aria-label="Zurück zur App">×</button></form><div class="sheet-body"><p class="small-copy">Die gespeicherten Einstellungen werden übernommen. Das Lichtschwert bleibt ausgeschaltet.</p><p id="unsavedWarning" class="dialog-warning" hidden>Ungespeicherte Änderungen werden beim Beenden ohne Speichern verworfen.</p><div class="dialog-actions"><button class="button primary" id="saveAndExit">Speichern & beenden</button><button class="button" id="discardAndExit">Ohne Speichern beenden</button></div></div></dialog>
+  <dialog id="batteryInfoDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">AKKU</span><h2>Akkumessung</h2></div><button class="close-sheet" aria-label="Akku-Info schließen">×</button></form><div class="sheet-body"><p id="batteryDetail" class="small-copy">Nicht verfügbar</p><p class="small-copy">Die Prozentanzeige wird aus der gemessenen Akkuspannung geschätzt. Bei ADC2 stammt die Messung von vor dem WLAN-Start, weil WLAN diesen ADC blockiert.</p></div></dialog>
+  <dialog id="debugDialog" class="sheet"><form method="dialog" class="sheet-header"><div><span class="eyebrow">DIAGNOSE</span><h2>Debug</h2></div><button class="close-sheet" aria-label="Debug schließen">×</button></form><div class="sheet-body"><h3>Gespeicherter SD-Fehler</h3><p id="debugStoredFault" class="small-copy"></p><dl id="debugStoredTrace" class="runtime-trace" hidden><dt>Neustartgrund beim SD-Fehler</dt><dd id="debugStoredReset">—</dd><dt>Hauptprogramm vor diesem Neustart</dt><dd id="debugStoredMain">—</dd><dt>Netzwerk vor diesem Neustart</dt><dd id="debugStoredNetwork">—</dd></dl><p class="small-copy">Temporäre Diagnose: Nur der erste SD-Initialisierungsfehler wird einmalig in Flash gespeichert. Normale Starts und WLAN-Sitzungen schreiben keine Diagnose in Flash oder EEPROM.</p><h3>Neustart-Diagnose</h3><dl class="runtime-trace"><dt>Neustartgrund</dt><dd id="debugReset">—</dd><dt>Letzter Hauptprogramm-Schritt vor Neustart</dt><dd id="debugPreviousMain">—</dd><dt>Letzter Netzwerk-Schritt vor Neustart</dt><dd id="debugPreviousNetwork">—</dd><dt>Aktueller Hauptprogramm-Schritt</dt><dd id="debugCurrentMain">—</dd><dt>Aktueller Netzwerk-Schritt</dt><dd id="debugCurrentNetwork">—</dd></dl><p class="small-copy">Die laufende Ablaufspur nutzt RTC-RAM und geht bei Stromverlust verloren. Der gespeicherte SD-Fehler bleibt erhalten.</p><h3>WLAN-Signalstärke</h3><output id="debugRssi" class="debug-voltage">— dBm</output><p class="small-copy">Empfangsstärke deines Geräts am ESP · geglättet, alle 2 Sekunden.</p><h3>Batteriespannung</h3><output id="debugVoltage" class="debug-voltage">— V</output><p id="debugBatterySource" class="small-copy"></p><p class="small-copy">Gemessene Akkuspannung vor der Umrechnung in Prozent, inklusive Spannungsteiler-Korrektur.</p><p class="small-copy">Bei ADC2 wird vor dem WLAN-Start gemessen, da WLAN den ADC2 blockiert.</p></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <!-- simulator-script -->
+  <script src="pulse_preview.js"></script>
+  <script src="blade_preview.js"></script>
+  <script src="profile_wizard.js"></script>
+  <script src="app.js"></script>
+  <script src="i18n.js"></script>
+</body>
+</html>
